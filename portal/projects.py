@@ -7,6 +7,8 @@ import os
 NEUROLOGY_URL = os.getenv("NEUROLOGY_URL", "/neurology/accounts/login/")
 BREAST_REGISTRY_URL = os.getenv("BREAST_REGISTRY_URL", "/login/?next=/app/")
 CARDIOVASCULAR_URL = os.getenv("CARDIOVASCULAR_URL", "/cardiovascular/")
+INTERNAL_MEDICINE_URL = os.getenv("INTERNAL_MEDICINE_URL", "/internal-medicine/")
+SURGERY_URL = os.getenv("SURGERY_URL", "/surgery/")
 RADIOLOGY_URL = os.getenv("RADIOLOGY_URL", "/radiology/")
 
 
@@ -54,6 +56,34 @@ PORTAL_PROJECTS = [
         "button": "Enter Breast Cancer Registry",
     },
     {
+        "key": "internal-medicine",
+        "name": "Internal Medicine",
+        "short_name": "Internal Medicine",
+        "description": (
+            "Comprehensive internal medicine patient records, clinical "
+            "assessments, diagnoses, investigations and specialty care."
+        ),
+        "image": "portal/images/internal_medicine_art.jpg",
+        "url": INTERNAL_MEDICINE_URL,
+        "theme": "internal-medicine",
+        "status": "active",
+        "button": "Enter Internal Medicine",
+    },
+    {
+        "key": "surgery",
+        "name": "Surgery",
+        "short_name": "Surgery",
+        "description": (
+            "Surgical patient records, preoperative assessments, "
+            "procedures, operative documentation and postoperative care."
+        ),
+        "image": "portal/images/surgery_art.jpg",
+        "url": SURGERY_URL,
+        "theme": "surgery",
+        "status": "active",
+        "button": "Enter Surgery",
+    },
+    {
         "key": "radiology",
         "name": "Radiology",
         "short_name": "Radiology",
@@ -72,7 +102,7 @@ _enabled_projects = {
     item.strip()
     for item in os.getenv(
         "PORTAL_ENABLED_PROJECTS",
-        "neurology,cardiovascular,breast-registry,radiology",
+        "neurology,cardiovascular,breast-registry,internal-medicine,surgery,radiology",
     ).split(",")
     if item.strip()
 }

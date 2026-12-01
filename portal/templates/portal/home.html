@@ -119,6 +119,99 @@ main{max-width:1250px;margin:58px auto;padding:0 24px;position:relative}
 .button:hover{filter:brightness(1.1)}
 .neurology .button{background:#2459bd}
 .breast .button{background:#c13f83}
+
+/* Internal Medicine — anatomical clinical identity */
+.art.internal-medicine {
+    background:
+        radial-gradient(ellipse at 72% 25%, rgba(32, 190, 210, .30), transparent 48%),
+        radial-gradient(ellipse at 25% 80%, rgba(177, 42, 70, .42), transparent 52%),
+        linear-gradient(135deg, #071629, #123b55 58%, #421d38);
+    isolation: isolate;
+}
+.art.internal-medicine img {
+    position: relative;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(.88) saturate(1.12) contrast(1.05);
+    transition: transform .35s ease, filter .35s ease;
+}
+.card.internal-medicine:hover .art.internal-medicine img {
+    transform: scale(1.035);
+    filter: brightness(.98) saturate(1.18) contrast(1.06);
+}
+.art.internal-medicine::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+        linear-gradient(135deg, rgba(5, 18, 35, .08), transparent 48%),
+        linear-gradient(0deg, rgba(7, 18, 35, .20), transparent 55%);
+}
+.internal-medicine .tag {
+    background: #e2f5f8;
+    color: #15566b;
+}
+.internal-medicine .button {
+    background: linear-gradient(110deg, #123e5b, #9d304b 72%, #bd5260);
+    box-shadow: 0 7px 18px rgba(111, 35, 62, .20);
+}
+.internal-medicine .button:hover {
+    filter: brightness(1.12);
+}
+
+/* Surgery — surgical precision identity */
+.art.surgery {
+    background:
+        radial-gradient(ellipse at 70% 22%, rgba(80, 190, 205, .28), transparent 46%),
+        radial-gradient(ellipse at 25% 78%, rgba(155, 45, 70, .30), transparent 50%),
+        linear-gradient(135deg, #071522, #123746 58%, #35202e);
+    isolation: isolate;
+}
+
+.art.surgery img {
+    position: relative;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(.90) saturate(1.08) contrast(1.06);
+    transition: transform .35s ease, filter .35s ease;
+}
+
+.card.surgery:hover .art.surgery img {
+    transform: scale(1.035);
+    filter: brightness(.99) saturate(1.15) contrast(1.07);
+}
+
+.art.surgery::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+        linear-gradient(135deg, rgba(4, 17, 29, .08), transparent 48%),
+        linear-gradient(0deg, rgba(5, 17, 29, .18), transparent 56%);
+}
+
+.surgery .tag {
+    background: #e4f5f6;
+    color: #155365;
+}
+
+.surgery .button {
+    background: linear-gradient(110deg, #123c50, #287f8c 62%, #a63850);
+    box-shadow: 0 7px 18px rgba(29, 86, 99, .22);
+}
+
+.surgery .button:hover {
+    filter: brightness(1.12);
+}
+
 .art.radiology {
     background: linear-gradient(135deg, #24104f, #7040a0, #2378bd);
 }
